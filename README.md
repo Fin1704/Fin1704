@@ -73,20 +73,6 @@ const Fin = {
 </div>
 
 
-## 📈 Activity Graph
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Fin1704&theme=react-dark&hide_border=true&area=true)](https://github.com/Fin1704)
-
-
-
-## 🏆 Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy-kannan.vercel.app/?username=Fin1704&theme=algolia&no-frame=true&no-bg=true&column=6" width="100%"/>
-
-</div>
-
 
 ## 🐍 Contribution Snake
 
